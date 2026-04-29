@@ -1,0 +1,6 @@
+# Kaku Assistant configuration.
+# Keep API keys and custom headers in local/kaku/assistant.toml.
+
+enabled = true
+model = "DeepSeek-V3.2"
+base_url = "https://api.vivgrid.com/v1"

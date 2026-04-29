@@ -1,0 +1,58 @@
+{
+  "terminal.integrated.fontSize": 15,
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "prettier.semi": false,
+  "prettier.singleQuote": true,
+  "editor.tabSize": 2,
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.fontSize": 18,
+  "editor.minimap.sectionHeaderFontSize": 12,
+  "debug.console.fontSize": 14,
+  "editor.largeFileOptimizations": false,
+  "marscode.internal.chatLanguage": "en",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[less]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "marscode.internal.experiments.marscode++": true,
+  "workbench.colorTheme": "One Dark Pro",
+  "window.zoomLevel": 0.5,
+  "workbench.iconTheme": "vscode-icons",
+  "trae.internal.experiments.trae++": true,
+  "json.schemaDownload.trustedDomains": {
+    "https://schemastore.azurewebsites.net/": true,
+    "https://raw.githubusercontent.com/": true,
+    "https://www.schemastore.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://json-schema.org/": true,
+    "https://biomejs.dev": true
+  },
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "python": true
+  },
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.autoFormatStrings": true,
+  "python.analysis.aiHoverSummaries": true,
+  "editor.defaultFormatter": "ms-python.black-formatter",
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "github.copilot.nextEditSuggestions.enabled": true
+}

@@ -1,0 +1,16 @@
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+
+[init]
+	defaultBranch = master
+
+[safe]
+	directory = *
+
+# Put private identity in local/gitconfig.local:
+# [user]
+#   name = Your Name
+#   email = you@example.com

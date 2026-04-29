@@ -1,0 +1,40 @@
+.DS_Store
+*.swp
+*.tmp
+
+# Machine-private overlay.
+local/
+*.local
+*.local.*
+
+# Credentials, sessions, histories, and caches should never be tracked.
+**/auth.json
+**/*token*
+**/*secret*
+**/*credential*
+**/*history*
+**/*session*
+**/sessions/
+**/archived_sessions/
+**/log/
+**/logs/
+**/cache/
+**/.cache/
+**/Local Storage/
+**/IndexedDB/
+**/Cookies*
+**/Login Data*
+**/History*
+**/Bookmarks.bak
+**/*.key
+**/*.pem
+**/*.p12
+**/*.sqlite
+**/*.sqlite-*
+**/*.db
+
+# Script/runtime output.
+.tmp/
+tmp/
+dist/
+node_modules/
